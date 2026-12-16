@@ -1,0 +1,112 @@
+{
+  "name": "@webship.co/workspace-react-router",
+  "version": "1.0.0",
+  "description": "React Router for Webship Workspace: the builder (`cmd-react-router-project.sh`, an app in the framework mode of React Router made with create-react-router: the official address book tutorial, finished, with a login, or the default template, on the 8.x line or the 7.x line) and the CLI tool in every sites folder, the default accounts, the React Router step pack wired into the testing setup, and its AI items in their folders: two agents, a skill, a command and two prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-react-router.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "features",
+    "scripts",
+    "testing",
+    "README.md",
+    "CHANGELOG.md",
+    "i18n"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.scripts.json",
+    "i18n": "node ${WORKSPACE_APP:-node_modules/@webship.co/workspace/core/workspace-app}/i18n-extract.mts --dir ."
+  },
+  "workspacePlugin": {
+    "name": "react-router",
+    "label": "React Router",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-react-router-project.sh",
+        "commands/cmd-tools-react-router-cli.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-react-router.sh"
+      ],
+      "args": [
+        "scripts/args/arg-react-router.sh",
+        "scripts/args/arg-react-router-cli.sh"
+      ],
+      "machine": [
+        "testing/site.feature",
+        "testing/default-site.feature",
+        "scripts/node/react-router-test-app.cts"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/react-router-site-builder.md",
+        "ai/agents/react-router-tester.md"
+      ],
+      "skills": [
+        "ai/skills/react-router-scenarios"
+      ],
+      "commands": [
+        "ai/commands/react-router-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/react-router-build-and-test.md",
+        "ai/prompts/react-router-scenarios-for-a-page.md"
+      ]
+    },
+    "features": [
+      "features/react-router.feature"
+    ],
+    "translations": {
+      "ar": "i18n/ar.json"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.15",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
