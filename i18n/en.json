@@ -1,0 +1,11 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos), made with create-react-router:",
+  "\"` npm,",
+  "\"` runs react-router in it, `--npm \"",
+  "` says what the app is; `--run \"",
+  "` sets up webship-js with the React Router step pack; `--run` runs the suite.",
+  "`bash cmd-react-router-project.sh",
+  "`bash cmd-tools-react-router-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "It runs in a container like every other project (DDEV project type generic, the app in site/, Node.js 24, served by the web container) at https://"
+]
