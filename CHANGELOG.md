@@ -6,8 +6,11 @@ The format follows [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-16
+
 ### Added
 
 - feat: [#1](https://github.com/webship/workspace-react-router/issues/1) Add a builder, a CLI tool, the step pack and AI items for React Router ([#2](https://github.com/webship/workspace-react-router/pull/2))
 
-[Unreleased]: https://github.com/webship/workspace-react-router/commits/1.0.x
+[Unreleased]: https://github.com/webship/workspace-react-router/compare/v1.0.0...1.0.x
+[1.0.0]: https://github.com/webship/workspace-react-router/releases/tag/v1.0.0
