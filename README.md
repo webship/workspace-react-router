@@ -1,5 +1,9 @@
 # @webship.co/workspace-react-router
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-react-router) · [GitHub](https://github.com/webship/workspace-react-router) · [Issues](https://github.com/webship/workspace-react-router/issues) · [Changelog](https://github.com/webship/workspace-react-router/blob/1.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/react-router) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 React Router for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real app in the framework mode of React Router (the successor of Remix) in a container
 with `create-react-router` — the official address book tutorial, finished, with a login, or the app of
@@ -16,7 +20,7 @@ unchanged.
 It is made from the reference platform plugin, `@webship.co/workspace-wordpress`, and runs its app the
 way the Next.js plugin runs its own: a generic container project whose web container serves the app.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -25,6 +29,8 @@ bash core/scripts/plugins.sh --activate react-router --with-needs               
 bash core/scripts/plugins.sh --install react-router                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure react-router                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require react-router --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
