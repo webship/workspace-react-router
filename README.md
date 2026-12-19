@@ -98,6 +98,17 @@ only this:
 | Install | `wp core install` | `react-router build`, then `react-router-serve` |
 | Accounts | WP-CLI | `scripts/node/react-router-test-app.cts`, run by the app's Node.js for the time of the call |
 
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with its role in React Router.
+
+| User | Role in React Router | What they can do |
+| --- | --- | --- |
+| `administrator` | none: the address book has no roles | Everything the app offers |
+| `editor` | none, as the other one | Everything the app offers |
+
+The address book signs in by user name; the default template's app has no login and no accounts. The password and how to add or remove the accounts are under [The default accounts](#the-default-accounts).
+
 ## The commands
 
 Run them from a sites folder. `--help` is safe on both.
@@ -216,7 +227,7 @@ check that nothing is left behind.
 
 ## Languages
 
-The strings this plugin draws are in `i18n/en.json`, written from the sources by the core's extractor, and translated in `i18n/ar.json`, which the manifest's `translations` ships. On a dashboard drawn in Arabic the plugin's menus, pages and settings labels are in Arabic; an older dashboard shows the English text.
+The strings this plugin draws are in `i18n/en.json`, written from the sources by the core's extractor, and translated in `i18n/ar.json` and `i18n/fr.json`, which the manifest's `translations` ships. On a dashboard drawn in Arabic or French the plugin's menus, pages and settings labels are in that language; an older dashboard shows the English text.
 
 After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-app npm run i18n` and add its translation to each catalog: `npm test` fails on a string that is not in the catalogs.
 
